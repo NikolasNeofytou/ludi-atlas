@@ -52,6 +52,11 @@ and phones are grade-B (platform-listed) unless a log line says otherwise, and
 nothing is verified on site — treat every field as a hypothesis until the first
 visit, per the scans themselves.
 
+A Playtomic recheck on 2026-11-14 logged what each Playtomic-listed venue sells
+and added two venues the scans missed: Koutrouzas Tennis Academy (Limassol) and
+American Academy Larnaca. Playtomic files some football under the sport
+"Football" rather than "Futsal" (Strovolos), so check both when you recheck.
+
 Famagusta is the thinnest district on the island: one commercial small-sided
 court (Ballers Club), one municipal 11v11 camp complex, one unidentified sports
 complex. Wembley Park sits in **Larnaca** district (Xylofagou) but is driven on

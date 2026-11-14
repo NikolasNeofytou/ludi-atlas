@@ -36,9 +36,15 @@
   "next_date": "",
   "flags": [
    "corporate events",
-   "big parking"
+   "big parking",
+   "uses competitor tool"
   ],
-  "log": [],
+  "log": [
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: listed on Playtomic as 'F.P. Football Park' (Spilaion, 3071; pin about 55 m from this one) with one padel court on sale and Padel as its only sport. A football park that sells padel online and keeps football on the phone — the padel-tell."
+   }
+  ],
   "district": "Limassol"
  },
  {
@@ -195,16 +201,22 @@
   "place_id": "ChIJp3-rU3Mz5xQRszWXyTwHs9o",
   "operator": "",
   "phone": "+357 97 443000",
-  "pitches": "padel-first; 1× 5v5",
+  "pitches": "padel-first; 2 futsal (Futsal 1–2 on Playtomic)",
   "stage": "unqualified",
   "owner": "Nikolas",
-  "next_action": "",
+  "next_action": "Watch, don't pitch — Playtomic already sells football here; recheck monthly",
   "next_date": "",
   "flags": [
    "padel-first",
-   "secondary"
+   "secondary",
+   "uses competitor tool"
   ],
-  "log": [],
+  "log": [
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Futsal 1 and Futsal 2 are on sale on Playtomic (playtomic.com/clubs/goall-padel-centers-limassol), evening slots 17:30–23:30 today, beside padel courts, classes and Americano tournaments. Two futsal courts, not the one 5v5 recorded here. The Playtomic pin sits about 120 m from this one (34.70247, 33.02377); Koutrouzas Tennis Academy is next door. Not verified on site."
+   }
+  ],
   "district": "Limassol"
  },
  {
@@ -461,6 +473,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 3. The padel-tell: pays for Playtomic (padel) yet keeps football on the phone — proof court-booking tools don't crack football. Hours 15:00–23:00. Unverified [A]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel only on Playtomic — football still off it."
    }
   ]
  },
@@ -608,7 +624,7 @@
   "pitches": "futsal count unpublished; padel, basketball; 07:00–01:00",
   "stage": "unqualified",
   "owner": "Nikolas",
-  "next_action": "Watch, don't pitch — the only Playtomic-bookable futsal in Cyprus found; recheck monthly as the Playtomic tripwire",
+  "next_action": "Watch, don't pitch — futsal is off Playtomic as of 2026-11-14; ask whether it went back to the phone or the school's own portal",
   "next_date": "",
   "flags": [
    "has website",
@@ -619,6 +635,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 9. School-owned (G.C. School of Careers), own portal + Playtomic. Early-warning post for Playtomic moving into football. Unverified [B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: the club page lists Padel only — two padel courts with slots, no futsal court and no futsal tab, although the description still mentions futsal courts. It is no longer the Playtomic-bookable futsal the 2026-08-25 scan recorded; Strovolos Sport Center (municipal) is."
    }
   ]
  },
@@ -646,6 +666,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 10. Padel-first, on Playtomic, corporate-futsal tournament venue. Mini-football rental mechanics unclear. Unverified [A/B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel only on Playtomic — football still off it."
    }
   ]
  },
@@ -713,15 +737,20 @@
   "pitches": "4 futsal — €50/hr weekdays, €40/hr weekends",
   "stage": "unqualified",
   "owner": "Nikolas",
-  "next_action": "",
+  "next_action": "Watch, don't pitch — Playtomic already sells football here; recheck monthly",
   "next_date": "",
   "flags": [
-   "secondary"
+   "secondary",
+   "uses competitor tool"
   ],
   "log": [
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 13. Glafkos Clerides municipal centre — hourly-rentable but municipal procurement makes it a poor sales target. Use as the price-floor benchmark. Unverified [A]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: all four courts (FUTSAL 1–4) are on sale on Playtomic (playtomic.com/clubs/strovolos-sports-center), with slots today. They are filed under the sport 'Football', not 'Futsal', so a futsal-only search misses them. The municipality moved futsal and tennis bookings to Playtomic on 13 Oct 2025 (strovolos.org.cy announcement of 15 Oct 2025): football has been sold on Playtomic in Nicosia for a year, and the 2026-08-25 scan missed it. Not verified on site."
    }
   ]
  },
@@ -802,6 +831,10 @@
    {
     "date": "2026-09-02",
     "text": "Maps re-sweep 2026-09-02: coordinates confirmed against the Maps record (Kosta Spirou 105, Tremithousa) — no longer approximate. Open until 01:00, 4.8★ across 59 reviews, live 'busier than usual' on a Wednesday afternoon. Two corrections: a review says 'two football fields, good coverage' against our three; and Pafos United Walking Football Club has its own Maps listing AT this venue with a direct number, +357 99 088387 — the district's expat audience, reachable without going through the operator."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel only on Playtomic — football still off it."
    }
   ]
  },
@@ -828,6 +861,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 2. The district's directory anchor; beach-strip location; parties, cafeteria, play park. Planfy online booking exists but is DISABLED — the best interview in Cyprus on why booking tools fail football. Hours 15:00–24:00 wk / 08:00–24:00 wknd. Unverified [B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: on Playtomic for Padel only — football is off Playtomic as well as off Planfy."
    }
   ]
  },
@@ -855,6 +892,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 3. Own website (rare here), family/party positioning, 07:00–23:00 daily; padel on Playtomic, football by phone. Coordinates cross-matched to its mapped pitch pair. Unrelated to the Ypsonas and Lakatamia Wembleys. Unverified [A/B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel and Tennis only on Playtomic — football still off it."
    }
   ]
  },
@@ -882,6 +923,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 4. Central park venue, 07:00–01:30, restaurant on site; padel on Playtomic. Rental basis for futsal is inferred, not operator-published. Unverified [B/C]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel only on Playtomic — football still off it."
    }
   ]
  },
@@ -898,7 +943,7 @@
   "pitches": "1 mini-football + 2 padel + 4 tennis (resort)",
   "stage": "unqualified",
   "owner": "Nikolas",
-  "next_action": "",
+  "next_action": "Watch, don't pitch — Playtomic already sells football here; recheck monthly",
   "next_date": "",
   "flags": [
    "uses competitor tool",
@@ -908,6 +953,10 @@
    {
     "date": "2026-08-25",
     "text": "Desk scan 2026-08-25: priority 5. Hill-resort venue on Playtomic — possibly the only online-bookable football slot in the district (verify football vs padel-only). Resort economics; watch-list. Unverified [A/B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: confirmed — one 'Mini Football' court is on sale on Playtomic (playtomic.com/clubs/minthis-resort-sports-grounds) under Futsal, with slots across today. Online-bookable football exists in Paphos district. Not verified on site."
    }
   ]
  },
@@ -1029,10 +1078,10 @@
   "place_id": "",
   "operator": "",
   "phone": "+357 97 000888",
-  "pitches": "1 futsal + 1 padbol + 3 padel — only the padel is bookable online",
+  "pitches": "1 futsal + 1 padbol + 3 padel — padel and futsal bookable on Playtomic",
   "stage": "unqualified",
   "owner": "Nikolas",
-  "next_action": "First call of the Famagusta round — they sell padel online and keep the futsal court off the same platform; ask why",
+  "next_action": "First call of the Famagusta round — they moved the futsal court onto Playtomic between September and November; ask why, and how it is going",
   "next_date": "",
   "flags": [
    "has website",
@@ -1043,6 +1092,10 @@
    {
     "date": "2026-09-02",
     "text": "Desk scan 2026-09-02: priority 1 of 3, and the only commercial small-sided court found anywhere in the district, in any channel. Nefelis 9, open 08:00–24:00 daily, Google 5.0★ (85 reviews). Padel 1–3 carry bookable slots on their own Playtomic; Futsal and Padbol are listed as sports with no inventory behind them — the padel-tell inside a single operator's account. Unverified [A/B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Futsal 1 now carries bookable slots on their Playtomic (19:30, 20:30 and 21:00 today); on 2026-09-02 it was listed with no inventory. The only operator seen moving football onto Playtomic — the interview to have before any other. Not verified on site."
    }
   ]
  },
@@ -1152,6 +1205,10 @@
    {
     "date": "2026-09-02",
     "text": "Corridor re-scan 2026-09-02: missed entirely by the Larnaca scan of 2026-08-25 — it appears in no futsal directory, only on Maps and Playtomic. Claims to be the first futsal venue in Cyprus (1997); reviews describe a new covered court ('you can even play in winter'). Google 4.9★ (34 reviews). Playtomic lists Available sports: Padel only, four courts, 06:00–23:30 — the third Cypriot operator caught selling padel online while keeping football on the phone. Unverified [A/B]."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Playtomic recheck 2026-11-14: Padel only on Playtomic — football still off it."
    }
   ]
  },
@@ -1388,6 +1445,58 @@
    {
     "date": "2026-09-02",
     "text": "Maps re-sweep 2026-09-02: third Limassol venue missing from the original seed, after Harakis Nova and Marakana. 4.4★ (73 reviews), ysmultistadium.com, unclaimed Maps listing; reviews describe training sessions, organised games and birthdays. Unverified [B]."
+   }
+  ]
+ },
+ {
+  "id": "koutrouzas-tennis-academy",
+  "name": "Koutrouzas Tennis Academy (mini football)",
+  "area": "Limassol north (Filathon 2)",
+  "district": "Limassol",
+  "lat": 34.70438,
+  "lng": 33.02446,
+  "place_id": "",
+  "operator": "",
+  "phone": "",
+  "pitches": "1 futsal court on Playtomic ('Futsal 1')",
+  "stage": "unqualified",
+  "owner": "Nikolas",
+  "next_action": "Watch, don't pitch — Playtomic already sells football here; recheck monthly",
+  "next_date": "",
+  "flags": [
+   "uses competitor tool",
+   "parties"
+  ],
+  "log": [
+   {
+    "date": "2026-11-14",
+    "text": "Found on the Playtomic recheck 2026-11-14; not in the Limassol scan. A futsal-only Playtomic club (playtomic.com/clubs/koutrouzas-tennis-academy): one court, 'Futsal 1', with seven slots on sale today 16:00–22:00. Open 14:00–23:30 weekdays, 06:00–23:30 weekends. Bills itself as the premier mini-football facility in Cyprus and sells birthday parties and team-building. About 200 m from goAll Limassol. Coordinates from the Playtomic pin. Not verified on site."
+   }
+  ]
+ },
+ {
+  "id": "american-academy-larnaca",
+  "name": "American Academy Larnaca – Sports Centre",
+  "area": "Larnaca centre (Grigori Afxentiou Ave)",
+  "district": "Larnaca",
+  "lat": 34.91822,
+  "lng": 33.62006,
+  "place_id": "",
+  "operator": "",
+  "phone": "",
+  "pitches": "2 futsal on Playtomic (Futsal 1–2) + padel, tennis, basketball",
+  "stage": "unqualified",
+  "owner": "Nikolas",
+  "next_action": "Watch, don't pitch — Playtomic already sells football here, in the launch city; recheck monthly",
+  "next_date": "",
+  "flags": [
+   "uses competitor tool",
+   "secondary"
+  ],
+  "log": [
+   {
+    "date": "2026-11-14",
+    "text": "Found on the Playtomic recheck 2026-11-14; missed by the Larnaca scans of 2026-08-25 and 2026-09-02. School-owned sports club (playtomic.com/clubs/american-academy-larnaca), Grigori Afxentiou 32: Futsal 1 and Futsal 2 on sale on Playtomic with slots today, beside padel, tennis, basketball and table tennis. The first Playtomic-bookable futsal found in Larnaca, the launch city, about 1.5 km from Camares. Coordinates from the Playtomic pin. Not verified on site."
    }
   ]
  }
