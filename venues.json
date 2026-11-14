@@ -229,10 +229,10 @@
   "place_id": "",
   "operator": "",
   "phone": "+357 97 978757",
-  "pitches": "unknown — 08:00–23:00 daily, cafeteria",
+  "pitches": "directory: ~6× 5v5, 3× 7v7, 1× 9v9, 1× 11v11 (unverified); 08:00–23:00 daily, cafeteria",
   "stage": "onboarding",
   "owner": "Nikolas",
-  "next_action": "Intake call with the paper form (courts, hours, contacts), then invite the owner to the dashboard; ask about the hand-matchmaking on the same call",
+  "next_action": "Intake call with the paper form (courts — the directory lists about eleven — hours, contacts, and Dromolaxia vs Kamares for the address), then invite the owner to the dashboard; ask about the hand-matchmaking on the same call",
   "next_date": "",
   "flags": [
    "owner-run",
@@ -254,6 +254,10 @@
    {
     "date": "2026-09-12",
     "text": "Renamed Kamares → Camares Futsal (the venue's own spelling, as in the Ludi app) and pin moved to the building pin the app uses (34.920880, 33.604131, placed 2026-08-22). The old pin sat about 3 km south-west, in Dromolaxia; the \"Aradippou corridor\" area label came from it."
+   },
+   {
+    "date": "2026-11-14",
+    "text": "Directory check 2026-11-14: the olakypros business listing ('Kamares Futsal') gives about six 5v5, three 7v7, one 9v9 and one 11v11 pitch (FIFA minimum size), birthday parties, and tournaments with prizes. Ludi has one court for it. The listing's address is Dromolaxia (Larnaca 7020), while the app pin sits in Kamares; settle it on the intake call. Not on Playtomic. Unverified [B]."
    }
   ]
  },
