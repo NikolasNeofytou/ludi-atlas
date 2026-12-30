@@ -15,7 +15,7 @@ district count as Limassol, the original patch).
    For a venue with no Google listing (an unregistered futsal), use the **Locate** field in the
    edit form: search a street/place (OpenStreetMap, no key) or press **Pick on map** and click.
 3. Press **Export JSON** → `venues.json` downloads.
-4. Replace `venues.json` in the repo and push. GitHub Pages redeploys; the readers' link shows the new state within ~10 minutes (Pages cache).
+4. Replace `venues.json` in the repo and push. Cloudflare Pages redeploys; the readers' link shows the new state within about a minute.
 5. Press **Discard draft** so your browser reads the published file again.
 
 ## Reports and plans (all views)
@@ -37,7 +37,16 @@ district count as Limassol, the original patch).
   who logs it and publishes.
 
 ## Deploy
-Push this folder to a GitHub repo, enable Pages from the root of `main`. Share the plain URL with the field crew; keep `?edit` to yourself.
+The atlas is internal: stages, next actions and log notes are the sales
+pipeline. It is served by Cloudflare Pages from this private repo, behind
+Cloudflare Access, which asks each reader for a one-time code sent to their
+email. Only the addresses on the Access policy get in. How it was set up, and
+how to add or remove a reader: [docs/private-hosting.md](docs/private-hosting.md).
+
+Share the plain URL with the field crew; keep `?edit` to yourself. `?edit`
+only switches the editor on in that browser. It is not a lock: nothing is
+published until `venues.json` is pushed to this repo, and only people with
+write access to the repo can do that.
 
 ## Data model (per venue)
 `id, name, area, district, lat, lng, place_id, operator, phone, pitches, stage, owner, next_action, next_date, flags[], log[{date,text}]`

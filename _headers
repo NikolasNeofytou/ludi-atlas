@@ -1,0 +1,9 @@
+# Cloudflare Pages response headers (ignored by GitHub Pages).
+# The atlas is an internal tool: keep it out of search engines and out of
+# other sites' frames, and send no address to the map and font hosts.
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Cache-Control: no-store
